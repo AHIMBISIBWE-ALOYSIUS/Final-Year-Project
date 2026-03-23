@@ -1,0 +1,45 @@
+[28-Feb-2026 11:40:00 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:00 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:02 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:02 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:03 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:03 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:04 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:04 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:51 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:51 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:52 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:52 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:52 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:52 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:40:54 Europe/Berlin] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\Agrimarkethub\config\auth.php on line 2
+[28-Feb-2026 11:40:54 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:41:17 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:41:18 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:41:19 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:41:49 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:51:57 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:52:02 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:53:59 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:53:59 Europe/Berlin] Number of farmer products found: 1
+[28-Feb-2026 11:53:59 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:54:00 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:54:00 Europe/Berlin] Number of farmer products found: 1
+[28-Feb-2026 11:54:00 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:54:01 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:54:01 Europe/Berlin] Number of farmer products found: 1
+[28-Feb-2026 11:54:01 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:54:02 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:54:02 Europe/Berlin] Number of farmer products found: 1
+[28-Feb-2026 11:54:02 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:54:02 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:54:02 Europe/Berlin] Number of farmer products found: 1
+[28-Feb-2026 11:54:02 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:54:36 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:54:36 Europe/Berlin] Number of farmer products found: 2
+[28-Feb-2026 11:54:36 Europe/Berlin] Product ID: 12, Product Name: Beans, Product Image: none
+[28-Feb-2026 11:54:36 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
+[28-Feb-2026 11:55:14 Europe/Berlin] Process product action: none
+[28-Feb-2026 11:55:14 Europe/Berlin] Number of farmer products found: 2
+[28-Feb-2026 11:55:14 Europe/Berlin] Product ID: 12, Product Name: Beans, Product Image: none
+[28-Feb-2026 11:55:14 Europe/Berlin] Product ID: 6, Product Name: Apples, Product Image: none
